@@ -1,0 +1,395 @@
+15:14:44.762 [main] INFO  testCases.TC_SignUp - Tests running on OS: windows | Browser: chrome
+15:14:44.819 [main] INFO  testCases.TC_SignUp - ***** Starting TC_Signup Test *********
+15:15:29.029 [main] INFO  testCases.TC_SignUp - Clicked on MyAccount link ........
+15:15:29.192 [main] INFO  testCases.TC_SignUp - Clicked on Register link .......
+15:15:29.193 [main] INFO  testCases.TC_SignUp - Providing customer detail .....
+15:17:16.870 [main] INFO  testCases.TC_SignUp - Tests running on OS: windows | Browser: chrome
+15:17:16.916 [main] INFO  testCases.TC_SignUp - ***** Starting TC_Signup Test *********
+15:17:48.502 [main] INFO  testCases.TC_SignUp - Clicked on MyAccount link ........
+15:17:49.244 [main] INFO  testCases.TC_SignUp - Clicked on Register link .......
+15:17:49.247 [main] INFO  testCases.TC_SignUp - Providing customer detail .....
+15:18:33.757 [main] INFO  testCases.TC_SignUp - Tests running on OS: windows | Browser: chrome
+15:18:33.784 [main] INFO  testCases.TC_SignUp - ***** Starting TC_Signup Test *********
+15:21:00.419 [main] INFO  testCases.TC_SignUp - Tests running on OS: windows | Browser: chrome
+15:21:00.492 [main] INFO  testCases.TC_SignUp - ***** Starting TC_Signup Test *********
+15:21:47.652 [main] INFO  testCases.TC_SignUp - Tests running on OS: windows | Browser: chrome
+15:21:47.701 [main] INFO  testCases.TC_SignUp - ***** Starting TC_Signup Test *********
+15:22:18.757 [main] INFO  testCases.TC_SignUp - Clicked on MyAccount link ........
+15:22:19.583 [main] INFO  testCases.TC_SignUp - Clicked on Register link .......
+15:22:19.583 [main] INFO  testCases.TC_SignUp - Providing customer detail .....
+15:39:21.040 [main] INFO  testCases.TC_SignUp - Tests running on OS: windows | Browser: chrome
+15:39:21.061 [main] INFO  testCases.TC_SignUp - ***** Starting TC_Signup Test *********
+15:39:52.038 [main] INFO  testCases.TC_SignUp - Clicked on MyAccount link ........
+15:39:55.165 [main] INFO  testCases.TC_SignUp - Clicked on Register link .......
+15:39:55.167 [main] INFO  testCases.TC_SignUp - Providing customer detail .....
+17:25:29.163 [main] INFO  testCases.TC_SignUp - Tests running on OS: windows | Browser: chrome
+17:25:29.236 [main] INFO  testCases.TC_SignUp - ***** Starting TC_Signup Test *********
+17:26:16.010 [main] INFO  testCases.TC_SignUp - Tests running on OS: windows | Browser: chrome
+17:26:16.033 [main] INFO  testCases.TC_SignUp - ***** Starting TC_Signup Test *********
+10:42:19.898 [main] INFO  testCases.TC_SignUp - Tests running on OS: windows | Browser: chrome
+10:42:19.945 [main] INFO  testCases.TC_SignUp - ***** Starting TC_Signup Test *********
+10:42:51.865 [main] INFO  testCases.TC_SignUp - Clicked on MyAccount link ........
+10:42:52.752 [main] INFO  testCases.TC_SignUp - Clicked on Register link .......
+10:42:52.755 [main] INFO  testCases.TC_SignUp - Providing customer detail .....
+10:51:28.446 [main] INFO  testCases.TC_SignUp - Tests running on OS: windows | Browser: chrome
+10:51:28.489 [main] INFO  testCases.TC_SignUp - ***** Starting TC_Signup Test *********
+10:54:22.158 [main] INFO  testCases.TC_SignUp - Tests running on OS: windows | Browser: chrome
+10:54:22.207 [main] INFO  testCases.TC_SignUp - ***** Starting TC_Signup Test *********
+10:54:32.876 [main] INFO  testCases.TC_SignUp - Clicked on MyAccount link ........
+10:54:33.276 [main] INFO  testCases.TC_SignUp - Clicked on Register link .......
+10:54:33.279 [main] INFO  testCases.TC_SignUp - Providing customer detail .....
+11:07:05.201 [main] INFO  testCases.TC_SignUp - Tests running on OS: windows | Browser: chrome
+11:07:05.270 [main] INFO  testCases.TC_SignUp - ***** Starting TC_Signup Test *********
+18:38:21.078 [main] INFO  testCases.TC_SignUp - Tests running on OS: windows | Browser: chrome
+18:38:21.145 [main] INFO  testCases.TC_SignUp - ***** Starting TC_Signup Test *********
+18:38:41.970 [main] INFO  testCases.TC_SignUp - Clicked on MyAccount link ........
+18:38:42.185 [main] INFO  testCases.TC_SignUp - Clicked on Register link .......
+18:38:42.209 [main] INFO  testCases.TC_SignUp - Providing customer detail .....
+18:41:10.734 [main] INFO  testCases.TC_SignUp - Tests running on OS: windows | Browser: chrome
+18:41:10.790 [main] INFO  testCases.TC_SignUp - ***** Starting TC_Signup Test *********
+18:41:31.464 [main] INFO  testCases.TC_SignUp - Clicked on MyAccount link ........
+18:41:31.717 [main] INFO  testCases.TC_SignUp - Clicked on Register link .......
+18:41:31.721 [main] INFO  testCases.TC_SignUp - Providing customer detail .....
+12:59:34.757 [main] INFO  testCases.TC_SignUp - Tests running on OS: windows | Browser: chrome
+12:59:34.809 [main] INFO  testCases.TC_SignUp - ***** Starting TC_Signup Test *********
+12:59:55.223 [main] INFO  testCases.TC_SignUp - Clicked on MyAccount link ........
+12:59:55.332 [main] INFO  testCases.TC_SignUp - Clicked on Register link .......
+12:59:55.334 [main] INFO  testCases.TC_SignUp - Providing customer detail .....
+13:23:18.532 [main] INFO  testCases.TC003_LoginDDT - Tests running on OS: windows | Browser: chrome
+13:23:18.896 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+13:23:18.902 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+13:23:18.910 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+13:23:19.606 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+13:23:19.606 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+13:23:19.610 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+13:23:19.649 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+13:23:19.650 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+13:23:19.651 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+13:23:19.688 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+13:23:19.689 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+13:23:19.692 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+13:23:19.719 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+13:23:19.722 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+13:23:19.725 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+13:23:19.759 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+13:23:19.759 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+13:23:19.760 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+13:23:19.779 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+13:23:19.780 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+13:23:19.780 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+13:23:19.803 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+13:23:19.804 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+13:23:19.804 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+13:23:19.834 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+13:23:19.835 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+13:23:19.839 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+13:23:19.913 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+13:23:19.913 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+13:23:19.917 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+13:23:19.965 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+13:23:19.965 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+13:23:19.966 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+13:23:19.990 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+13:23:19.992 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+13:23:19.993 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+13:23:20.010 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+13:23:20.011 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+13:23:20.012 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+13:23:20.038 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+13:23:20.039 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+13:23:20.039 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+13:23:20.053 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+13:23:20.054 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+13:23:20.054 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+13:23:20.073 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+13:23:20.073 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+13:23:20.074 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+13:23:20.087 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+13:23:20.089 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+13:23:20.089 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+13:23:20.134 [main] INFO  testCases.TC003_LoginDDT - ******* Started TC003_LoginDDT ***** 
+13:23:29.508 [main] INFO  testCases.TC003_LoginDDT - ******* Started TC003_LoginDDT ***** 
+13:23:29.517 [main] INFO  testCases.TC003_LoginDDT - ******* Started TC003_LoginDDT ***** 
+13:23:29.525 [main] INFO  testCases.TC003_LoginDDT - ******* Started TC003_LoginDDT ***** 
+13:23:29.533 [main] INFO  testCases.TC003_LoginDDT - ******* Started TC003_LoginDDT ***** 
+18:31:16.729 [main] INFO  testCases.TC002_LoginTest - Tests running on OS: windows | Browser: chrome
+18:31:16.762 [main] INFO  testCases.TC002_LoginTest - ******* Started TC002_LoginTest ***** 
+18:31:37.343 [main] ERROR testCases.TC002_LoginTest - Exception occurred during login test: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@type='password']"}
+  (Session info: chrome=141.0.7390.123)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.29.0', revision: '5fc1ec94cb'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6390a2ed202ae58f1cdf1ef274c3e8e5, findElement {using=xpath, value=//input[@type='password']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\Gowtham\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65120}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65120/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6390a2ed202ae58f1cdf1ef274c3e8e5
+18:32:03.772 [main] INFO  testCases.TC_SignUp - Tests running on OS: windows | Browser: chrome
+18:32:03.814 [main] INFO  testCases.TC_SignUp - ***** Starting TC_Signup Test *********
+18:32:14.143 [main] INFO  testCases.TC_SignUp - Clicked on MyAccount link ........
+18:32:14.298 [main] INFO  testCases.TC_SignUp - Clicked on Register link .......
+18:32:14.299 [main] INFO  testCases.TC_SignUp - Providing customer detail .....
+17:44:32.967 [main] INFO  testCases.TC_SignUp - Tests running on OS: windows | Browser: chrome
+17:44:33.008 [main] INFO  testCases.TC_SignUp - ***** Starting TC_Signup Test *********
+17:44:43.624 [main] INFO  testCases.TC_SignUp - Clicked on MyAccount link ........
+17:44:43.888 [main] INFO  testCases.TC_SignUp - Clicked on Register link .......
+17:44:43.909 [main] INFO  testCases.TC_SignUp - Providing customer detail .....
+17:45:17.050 [main] INFO  testCases.TC_SignUp - Tests running on OS: windows | Browser: chrome
+17:45:17.114 [main] INFO  testCases.TC_SignUp - ***** Starting TC_Signup Test *********
+17:45:27.745 [main] INFO  testCases.TC_SignUp - Clicked on MyAccount link ........
+17:45:27.993 [main] INFO  testCases.TC_SignUp - Clicked on Register link .......
+17:45:27.994 [main] INFO  testCases.TC_SignUp - Providing customer detail .....
+11:01:32.517 [main] INFO  testCases.TC002_LoginTest - Tests running on OS: windows | Browser: chrome
+11:01:32.555 [main] INFO  testCases.TC002_LoginTest - ******* Started TC002_LoginTest ***** 
+11:01:43.818 [main] ERROR testCases.TC002_LoginTest - Exception occurred during login test: Error communicating with the remote browser. It may have died.
+Build info: version: '4.29.0', revision: '5fc1ec94cb'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [27677dc3ec59a90f631090c95bcb34b9, findElement [value, using]]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\Gowtham\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49863}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49863/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 27677dc3ec59a90f631090c95bcb34b9
+11:01:51.110 [main] INFO  testCases.TC002_LoginTest - Tests running on OS: windows | Browser: chrome
+11:01:51.166 [main] INFO  testCases.TC002_LoginTest - ******* Started TC002_LoginTest ***** 
+11:02:01.841 [main] ERROR testCases.TC002_LoginTest - Exception occurred during login test: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@placeholder=' '][@type='email']"}
+  (Session info: chrome=141.0.7390.123)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.29.0', revision: '5fc1ec94cb'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [85de86ca47441b54336e1a78431f3b29, findElement {value=//input[@placeholder=' '][@type='email'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\Gowtham\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63478}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63478/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 85de86ca47441b54336e1a78431f3b29
+11:09:35.432 [main] INFO  testCases.TC002_LoginTest - Tests running on OS: windows | Browser: chrome
+11:09:35.483 [main] INFO  testCases.TC002_LoginTest - ******* Started TC002_LoginTest ***** 
+11:09:46.092 [main] ERROR testCases.TC002_LoginTest - Exception occurred during login test: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@placeholder=' '][@type='email']"}
+  (Session info: chrome=141.0.7390.123)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.29.0', revision: '5fc1ec94cb'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [e2e0656b021e981a26fdb6db91e2aa29, findElement {using=xpath, value=//input[@placeholder=' '][@type='email']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\Gowtham\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60607}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60607/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e2e0656b021e981a26fdb6db91e2aa29
+12:29:07.287 [main] INFO  testCases.TC002_LoginTest - Tests running on OS: windows | Browser: chrome
+12:29:07.337 [main] INFO  testCases.TC002_LoginTest - ******* Started TC002_LoginTest ***** 
+12:29:18.069 [main] ERROR testCases.TC002_LoginTest - Exception occurred during login test: invalid session id: session deleted as the browser has closed the connection
+from disconnected: unable to send message to renderer
+  (Session info: chrome=141.0.7390.123)
+Build info: version: '4.29.0', revision: '5fc1ec94cb'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [06d1422d76fb8dde942f0e54c1bda7be, findElement {using=xpath, value=//input[@type='password']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\Gowtham\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52979}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52979/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 06d1422d76fb8dde942f0e54c1bda7be
+12:40:36.140 [main] INFO  testCases.TC002_LoginTest - Tests running on OS: windows | Browser: chrome
+12:40:36.188 [main] INFO  testCases.TC002_LoginTest - ******* Started TC002_LoginTest ***** 
+12:41:46.460 [main] INFO  testCases.TC002_LoginTest - Tests running on OS: windows | Browser: chrome
+12:41:46.496 [main] INFO  testCases.TC002_LoginTest - ******* Started TC002_LoginTest ***** 
+15:54:41.459 [main] INFO  testCases.TC002_LoginTest - Tests running on OS: windows | Browser: chrome
+15:54:41.515 [main] INFO  testCases.TC002_LoginTest - ******* Started TC002_LoginTest ***** 
+16:02:05.375 [main] INFO  testCases.TC002_LoginTest - Tests running on OS: windows | Browser: chrome
+16:02:05.421 [main] INFO  testCases.TC002_LoginTest - ******* Started TC002_LoginTest ***** 
+16:02:16.048 [main] ERROR testCases.TC002_LoginTest - Exception occurred during login test: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@placeholder=' '][@type='email']"}
+  (Session info: chrome=141.0.7390.123)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.29.0', revision: '5fc1ec94cb'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [b719d2de7bcefa904ac3c13522132444, findElement {value=//input[@placeholder=' '][@type='email'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\Gowtham\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58455}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58455/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b719d2de7bcefa904ac3c13522132444
+16:11:48.187 [main] INFO  testCases.TC002_LoginTest - Tests running on OS: windows | Browser: chrome
+16:11:48.234 [main] INFO  testCases.TC002_LoginTest - ******* Started TC002_LoginTest ***** 
+16:12:24.676 [main] INFO  testCases.TC002_LoginTest - Tests running on OS: windows | Browser: chrome
+16:12:24.704 [main] INFO  testCases.TC002_LoginTest - ******* Started TC002_LoginTest ***** 
+18:10:43.566 [main] INFO  testCases.TC002_LoginTest - Tests running on OS: windows | Browser: chrome
+18:10:43.611 [main] INFO  testCases.TC002_LoginTest - ******* Started TC002_LoginTest ***** 
+18:10:48.197 [main] ERROR testCases.TC002_LoginTest - Exception occurred during login test: Error communicating with the remote browser. It may have died.
+Build info: version: '4.29.0', revision: '5fc1ec94cb'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [2977cd674270b0f1430fe66779534b0d, findElement [value, using]]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\Gowtham\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62772}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62772/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 2977cd674270b0f1430fe66779534b0d
+18:11:43.581 [main] INFO  testCases.TC002_LoginTest - Tests running on OS: windows | Browser: chrome
+18:11:43.626 [main] INFO  testCases.TC002_LoginTest - ******* Started TC002_LoginTest ***** 
+18:11:47.323 [main] ERROR testCases.TC002_LoginTest - Exception occurred during login test: Error communicating with the remote browser. It may have died.
+Build info: version: '4.29.0', revision: '5fc1ec94cb'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [2a7f0a9cd38ab58ebc216576fe423013, findElement [using, value]]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\Gowtham\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52491}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52491/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 2a7f0a9cd38ab58ebc216576fe423013
+18:15:05.015 [main] INFO  testCases.TC002_LoginTest - Tests running on OS: windows | Browser: chrome
+18:15:05.070 [main] INFO  testCases.TC002_LoginTest - ******* Started TC002_LoginTest ***** 
+18:15:19.681 [main] ERROR testCases.TC002_LoginTest - Exception occurred during login test: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@placeholder=' '][@type='email']"}
+  (Session info: chrome=141.0.7390.123)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.29.0', revision: '5fc1ec94cb'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [906a6d0bbf1e156ab7fd631c52b31c9e, findElement {using=xpath, value=//input[@placeholder=' '][@type='email']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\Gowtham\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59857}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59857/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 906a6d0bbf1e156ab7fd631c52b31c9e
+18:16:16.002 [main] INFO  testCases.TC002_LoginTest - Tests running on OS: windows | Browser: chrome
+18:16:16.049 [main] INFO  testCases.TC002_LoginTest - ******* Started TC002_LoginTest ***** 
+18:16:26.709 [main] ERROR testCases.TC002_LoginTest - Exception occurred during login test: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@placeholder=' '][@type='email']"}
+  (Session info: chrome=141.0.7390.123)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.29.0', revision: '5fc1ec94cb'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6e88bcc04b8c3a0dfbe55ba8516ab80b, findElement {using=xpath, value=//input[@placeholder=' '][@type='email']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\Gowtham\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50326}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50326/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6e88bcc04b8c3a0dfbe55ba8516ab80b
+18:18:03.664 [main] INFO  testCases.TC002_LoginTest - Tests running on OS: windows | Browser: chrome
+18:18:03.710 [main] INFO  testCases.TC002_LoginTest - ******* Started TC002_LoginTest ***** 
+18:18:15.112 [main] ERROR testCases.TC002_LoginTest - Exception occurred during login test: Error communicating with the remote browser. It may have died.
+Build info: version: '4.29.0', revision: '5fc1ec94cb'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [cd348156c2ff1e7e69b059007c47212b, findElement [using, value]]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\Gowtham\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62992}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62992/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: cd348156c2ff1e7e69b059007c47212b
+18:21:28.451 [main] INFO  testCases.TC002_LoginTest - Tests running on OS: windows | Browser: chrome
+18:21:28.504 [main] INFO  testCases.TC002_LoginTest - ******* Started TC002_LoginTest ***** 
+18:21:42.632 [main] ERROR testCases.TC002_LoginTest - Exception occurred during login test: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@placeholder=' '][@type='email']"}
+  (Session info: chrome=141.0.7390.123)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.29.0', revision: '5fc1ec94cb'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [a5289ca311f9411074aedde15be1800a, findElement {using=xpath, value=//input[@placeholder=' '][@type='email']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\Gowtham\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61502}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61502/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a5289ca311f9411074aedde15be1800a
+18:35:45.754 [main] INFO  testCases.TC002_LoginTest - Tests running on OS: windows | Browser: chrome
+18:35:45.795 [main] INFO  testCases.TC002_LoginTest - ******* Started TC002_LoginTest ***** 
+18:37:04.599 [main] INFO  testCases.TC002_LoginTest - Tests running on OS: windows | Browser: chrome
+18:37:04.677 [main] INFO  testCases.TC002_LoginTest - ******* Started TC002_LoginTest ***** 
+18:37:28.327 [main] INFO  testCases.TC002_LoginTest - ******* Finished TC002_LoginTest ***** 
+18:47:32.746 [main] INFO  testCases.TC003_LoginDDT - Tests running on OS: windows | Browser: chrome
+18:47:33.149 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+18:47:33.160 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+18:47:33.164 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+18:47:34.609 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+18:47:34.613 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+18:47:34.617 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+18:47:34.688 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+18:47:34.690 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+18:47:34.691 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+18:47:34.773 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+18:47:34.774 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+18:47:34.776 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+18:47:34.830 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+18:47:34.832 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+18:47:34.835 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+18:47:34.878 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+18:47:34.880 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+18:47:34.882 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+18:47:34.929 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+18:47:34.931 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+18:47:34.934 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+18:47:34.990 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+18:47:34.992 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+18:47:34.994 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+18:47:35.032 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+18:47:35.033 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+18:47:35.035 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+18:47:35.082 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+18:47:35.084 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+18:47:35.086 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+18:47:35.123 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+18:47:35.125 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+18:47:35.126 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+18:47:35.157 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+18:47:35.159 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+18:47:35.160 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+18:47:35.192 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+18:47:35.194 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+18:47:35.195 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+18:47:35.237 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+18:47:35.238 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+18:47:35.239 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+18:47:35.284 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+18:47:35.285 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+18:47:35.286 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+18:47:35.345 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+18:47:35.349 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+18:47:35.350 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+18:47:35.432 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+18:47:35.433 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+18:47:35.436 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+18:47:35.533 [main] INFO  testCases.TC003_LoginDDT - ******* Started TC003_LoginDDT ***** 
+18:48:00.553 [main] INFO  testCases.TC003_LoginDDT - ******* Started TC003_LoginDDT ***** 
+18:48:23.797 [main] INFO  testCases.TC003_LoginDDT - ******* Started TC003_LoginDDT ***** 
+18:48:23.804 [main] INFO  testCases.TC003_LoginDDT - ******* Started TC003_LoginDDT ***** 
+18:48:23.812 [main] INFO  testCases.TC003_LoginDDT - ******* Started TC003_LoginDDT ***** 
+10:44:53.675 [main] INFO  testCases.TC002_Login - Tests running on OS: windows | Browser: chrome
+10:44:53.734 [main] INFO  testCases.TC002_Login - ******* Started TC002_LoginTest ***** 
+10:45:04.534 [main] ERROR testCases.TC002_Login - Exception occurred during login test: Login button not found or not clickable.
+10:45:31.479 [main] INFO  testCases.TC002_Login - Tests running on OS: windows | Browser: chrome
+10:45:31.560 [main] INFO  testCases.TC002_Login - ******* Started TC002_LoginTest ***** 
+10:45:43.403 [main] ERROR testCases.TC002_Login - Exception occurred during login test: Error communicating with the remote browser. It may have died.
+Build info: version: '4.29.0', revision: '5fc1ec94cb'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [87119ef9fc8018c61a8d888f729d24db, findElement [value, using]]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.135, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\Gowtham\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49679}, goog:processID: 5804, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49679/devtoo..., se:cdpVersion: 142.0.7444.135, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 87119ef9fc8018c61a8d888f729d24db
+13:15:27.971 [main] INFO  testCases.TC004_Add_To_Cart - Tests running on OS: windows | Browser: chrome
+13:15:28.054 [main] INFO  testCases.TC004_Add_To_Cart - ******* Started TC004_Adding Products *****
+13:25:14.781 [main] INFO  testCases.TC004_Add_To_Cart - Tests running on OS: windows | Browser: chrome
+13:25:14.814 [main] INFO  testCases.TC004_Add_To_Cart - ******* Started TC004_Adding Products *****
+13:26:39.979 [main] INFO  testCases.TC004_Add_To_Cart - Tests running on OS: windows | Browser: chrome
+13:26:40.015 [main] INFO  testCases.TC004_Add_To_Cart - ******* Started TC004_Adding Products *****
+15:22:35.555 [main] INFO  testCases.TC004_Add_To_Cart - Tests running on OS: windows | Browser: chrome
+15:22:35.588 [main] INFO  testCases.TC004_Add_To_Cart - ******* Started TC004_Adding Products *****
+15:22:58.058 [main] INFO  testCases.TC004_Add_To_Cart - ******* Finished TC004_Adding Products *****
+15:30:35.159 [main] INFO  testCases.TC004_Add_To_Cart - Tests running on OS: windows | Browser: chrome
+15:30:35.208 [main] INFO  testCases.TC004_Add_To_Cart - ******* Started TC004_Adding Products *****
+15:30:47.505 [main] INFO  testCases.TC004_Add_To_Cart - Tests running on OS: windows | Browser: chrome
+15:30:47.551 [main] INFO  testCases.TC004_Add_To_Cart - ******* Started TC004_Adding Products *****
+15:31:28.881 [main] INFO  testCases.TC004_Add_To_Cart - ******* Finished TC004_Adding Products *****
+15:36:07.150 [main] INFO  testCases.TC004_Add_To_Cart - Tests running on OS: windows | Browser: chrome
+15:36:07.183 [main] INFO  testCases.TC004_Add_To_Cart - ******* Started TC004_Adding Products *****
+15:36:57.669 [main] INFO  testCases.TC004_Add_To_Cart - ******* Finished TC004_Adding Products *****
+15:39:29.950 [main] INFO  testCases.TC004_Add_To_Cart - Tests running on OS: windows | Browser: chrome
+15:39:29.994 [main] INFO  testCases.TC004_Add_To_Cart - ******* Started TC004_Adding Products *****
+15:40:20.465 [main] INFO  testCases.TC004_Add_To_Cart - ******* Finished TC004_Adding Products *****
+15:40:48.473 [main] INFO  testCases.TC004_Add_To_Cart - Tests running on OS: windows | Browser: chrome
+15:40:48.506 [main] INFO  testCases.TC004_Add_To_Cart - ******* Started TC004_Adding Products *****
+15:41:39.071 [main] INFO  testCases.TC004_Add_To_Cart - ******* Finished TC004_Adding Products *****
+15:56:50.644 [main] INFO  testCases.TC004_Add_To_Cart - Tests running on OS: windows | Browser: chrome
+15:56:50.691 [main] INFO  testCases.TC004_Add_To_Cart - ******* Started TC004_Adding Products *****
+15:57:44.144 [main] INFO  testCases.TC004_Add_To_Cart - ******* Finished TC004_Adding Products *****
+15:59:32.908 [main] INFO  testCases.TC004_Add_To_Cart - Tests running on OS: windows | Browser: chrome
+15:59:32.958 [main] INFO  testCases.TC004_Add_To_Cart - ******* Started TC004_Adding Products *****
+16:00:28.178 [main] INFO  testCases.TC004_Add_To_Cart - ******* Finished TC004_Adding Products *****
+16:02:26.149 [main] INFO  testCases.TC004_Add_To_Cart - Tests running on OS: windows | Browser: chrome
+16:02:26.175 [main] INFO  testCases.TC004_Add_To_Cart - ******* Started TC004_Adding Products *****
+16:02:58.778 [main] INFO  testCases.TC004_Add_To_Cart - ******* Finished TC004_Adding Products *****
+16:03:16.082 [main] INFO  testCases.TC004_Add_To_Cart - Tests running on OS: windows | Browser: chrome
+16:03:16.130 [main] INFO  testCases.TC004_Add_To_Cart - ******* Started TC004_Adding Products *****
+16:03:48.310 [main] INFO  testCases.TC004_Add_To_Cart - ******* Finished TC004_Adding Products *****
+16:12:50.110 [main] INFO  testCases.TC004_Add_To_Cart - Tests running on OS: windows | Browser: chrome
+16:12:50.149 [main] INFO  testCases.TC004_Add_To_Cart - ******* Started TC004_Adding Products *****
+16:13:22.077 [main] INFO  testCases.TC004_Add_To_Cart - ******* Finished TC004_Adding Products *****
+16:15:03.670 [main] INFO  testCases.TC004_Add_To_Cart - Tests running on OS: windows | Browser: chrome
+16:15:03.704 [main] INFO  testCases.TC004_Add_To_Cart - ******* Started TC004_Adding Products *****
+16:15:35.785 [main] INFO  testCases.TC004_Add_To_Cart - ******* Finished TC004_Adding Products *****
+16:19:26.893 [main] INFO  testCases.TC004_Add_To_Cart - Tests running on OS: windows | Browser: chrome
+16:19:26.932 [main] INFO  testCases.TC004_Add_To_Cart - ******* Started TC004_Adding Products *****
+16:19:39.504 [main] INFO  testCases.TC004_Add_To_Cart - ******* Finished TC004_Adding Products *****
+16:21:35.263 [main] INFO  testCases.TC004_Add_To_Cart - Tests running on OS: windows | Browser: chrome
+16:21:35.307 [main] INFO  testCases.TC004_Add_To_Cart - ******* Started TC004_Adding Products *****
+16:21:47.738 [main] INFO  testCases.TC004_Add_To_Cart - ******* Finished TC004_Adding Products *****
+16:21:55.619 [main] INFO  testCases.TC004_Add_To_Cart - Tests running on OS: windows | Browser: chrome
+16:21:55.669 [main] INFO  testCases.TC004_Add_To_Cart - ******* Started TC004_Adding Products *****
+16:22:08.116 [main] INFO  testCases.TC004_Add_To_Cart - ******* Finished TC004_Adding Products *****
+16:23:52.564 [main] INFO  testCases.TC004_Add_To_Cart - Tests running on OS: windows | Browser: chrome
+16:23:52.610 [main] INFO  testCases.TC004_Add_To_Cart - ******* Started TC004_Adding Products *****
+16:24:11.027 [main] INFO  testCases.TC004_Add_To_Cart - ******* Finished TC004_Adding Products *****
+17:54:01.785 [main] INFO  testCases.TC004_Add_To_Cart - Tests running on OS: windows | Browser: chrome
+17:54:01.830 [main] INFO  testCases.TC004_Add_To_Cart - ******* Started TC004_Adding Products *****
+17:54:15.910 [main] INFO  testCases.TC004_Add_To_Cart - ******* Finished TC004_Adding Products *****
+15:54:50.860 [main] INFO  testCases.TC004_Add_To_Cart - Tests running on OS: windows | Browser: chrome
+15:54:50.928 [main] INFO  testCases.TC004_Add_To_Cart - ******* Started TC004_Adding Products *****
